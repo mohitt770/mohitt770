@@ -8,7 +8,7 @@ I build projects in **Python**, **Machine Learning**, and **Workflow Automation 
 - **Automation & Tools:** n8n, REST APIs, Telegram Bots, Google Sheets API, Git & GitHub
 
 ### 🚀 Featured Projects
-- **[ML_LAB](https://github.com/mohitt770/ML_LAB)** – Machine learning notebooks including Electrical Motor Fault Prediction (Random Forest) and Traffic Congestion Prediction.
+- **[ML_LAB](https://github.com/mohitt770/ML_LAB)** – Machine learning notebooks including Electrical Motor Fault Prediction (Random Forest) and supervised learning experiments.
 - **[n8n Automation Projects](https://github.com/mohitt770/n8n-automation-projects)** – Self-hosted n8n workflows, including an automated Live Weather & Quotes Telegram Bot using REST APIs.
 - **Smart Error Monitoring Workflow (n8n)** – Automated pipeline that classifies incoming alerts (CRITICAL vs. NORMAL) and logs them to Google Sheets.
 
